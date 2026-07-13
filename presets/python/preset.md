@@ -7,6 +7,7 @@ A Python app / CLI / API. Ruff (lint) + pytest, tests grow per feature.
 - `pyproject.toml` (or `requirements-dev.txt`) with `ruff`, `pytest`
 - `tests/` → a starter `test_*.py`
 - app code under `src/`
+- `tools/dashboard/` stays as-is (the factory dashboard is stack-agnostic; it only needs Node ≥ 20 locally)
 
 ## Engineering-skill rules for this stack
 - Python 3.11+ standard library first; no new *runtime* dependency without an ADR.
@@ -19,4 +20,5 @@ A Python app / CLI / API. Ruff (lint) + pytest, tests grow per feature.
 python -m pip install ruff pytest
 ruff check .
 pytest -q
+node tools/dashboard/server.js   # local dashboard → http://localhost:4700 (Node ≥ 20, dev-only)
 ```

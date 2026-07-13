@@ -5,7 +5,8 @@
   "description": "Dev-only test/lint tooling (web-vanilla preset). The shipped app in src/ has no runtime dependency.",
   "scripts": {
     "lint": "node tools/lint.mjs",
-    "test": "playwright test"
+    "test": "playwright test",
+    "factory": "node tools/dashboard/server.js"
   },
   "devDependencies": {
     "@playwright/test": "^1.49.0"

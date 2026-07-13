@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Factory — Dashboard</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏭</text></svg>">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-icon">🏭</span>
+    <span class="brand-name">AI Factory</span>
+    <select id="project-select" class="project-select" title="Project"></select>
+  </div>
+  <nav class="tabs" id="nav-tabs">
+    <button class="tab active" data-view="factory">Factory</button>
+    <button class="tab" data-view="explorer">Explorer</button>
+    <button class="tab" data-view="costs">Costs</button>
+    <button class="tab" data-view="log">Log</button>
+  </nav>
+  <div class="topbar-right">
+    <span id="live-pill" class="live-pill idle"><span class="dot"></span><span id="live-text">connecting…</span></span>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Factory view -->
+  <section id="view-factory" class="view active">
+    <div id="hero"></div>
+    <div id="stat-tiles" class="tiles"></div>
+    <div class="board-head">
+      <h2>Feature board</h2>
+      <span class="hint">drag a card to move it — this updates <code>.factory/roadmap.md</code></span>
+    </div>
+    <div id="board" class="board"></div>
+  </section>
+
+  <!-- Explorer view -->
+  <section id="view-explorer" class="view">
+    <div class="explorer">
+      <aside id="file-tree" class="file-tree"></aside>
+      <div id="file-viewer" class="file-viewer">
+        <div class="viewer-empty">Select a file to view it</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Costs view -->
+  <section id="view-costs" class="view">
+    <div id="cost-tiles" class="tiles"></div>
+    <div class="panel">
+      <h2>Dev cost per pipeline step <span class="unit">tokens</span></h2>
+      <div id="cost-chart" class="viz-root"></div>
+    </div>
+    <div class="panel">
+      <h2>All metered steps</h2>
+      <div class="table-wrap"><table id="cost-table"></table></div>
+    </div>
+  </section>
+
+  <!-- Log view -->
+  <section id="view-log" class="view">
+    <div class="log-grid">
+      <div class="panel"><h2>Build log</h2><div id="build-log"></div></div>
+      <div class="panel"><h2>Factory runs</h2><div id="runs-list"></div></div>
+      <div class="panel"><h2>Decisions (ADRs)</h2><div id="decisions-list"></div></div>
+      <div class="panel"><h2>Bugs</h2><div id="bugs-list"></div></div>
+    </div>
+  </section>
+</main>
+
+<!-- Feature detail drawer -->
+<div id="drawer-backdrop" class="drawer-backdrop"></div>
+<aside id="drawer" class="drawer">
+  <div class="drawer-head">
+    <div id="drawer-title"></div>
+    <button id="drawer-close" class="icon-btn" title="Close">✕</button>
+  </div>
+  <div id="drawer-tabs" class="drawer-tabs"></div>
+  <div id="drawer-body" class="drawer-body"></div>
+</aside>
+
+<div id="toast" class="toast"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

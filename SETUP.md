@@ -37,5 +37,7 @@ Pre-fill `project-config.yaml`, then run **`./setup.sh --yes`** to skip the ques
 
 ## After onboarding
 - Build a feature: **`/factory-run <id>`** (metered, isolated) — or trigger skills manually.
+- Watch the factory live: **`npm run factory`** (or `/dashboard`) → http://localhost:4700 — pipeline
+  stepper, drag-and-drop feature board (writes back to `roadmap.md`), file explorer, dev costs.
 - Fix a bug: **`/bugfix <BUG-ID>`** (test-first).
 - Everything flows: branch → commit → CI → PR → green → merge → wrap, mirrored to Issues.

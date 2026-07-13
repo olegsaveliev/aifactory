@@ -4,7 +4,8 @@ A Node / TypeScript app or library. ESLint + Vitest, tests grow per feature.
 
 ## Files this preset installs (when `/setup` applies it)
 - `.github/workflows/ci.yml` → the `ci.yml` in this folder (install → lint → test on push/PR)
-- `package.json` scripts: `"lint": "eslint ."`, `"test": "vitest run"`
+- `package.json` scripts: `"lint": "eslint ."`, `"test": "vitest run"` — and KEEP
+  `"factory": "node tools/dashboard/server.js"` (the factory dashboard is stack-agnostic)
 - `tests/` → a starter `*.test.js`/`*.test.ts`
 - dev deps: `eslint`, `vitest` (+ `typescript` if TS)
 
@@ -19,4 +20,5 @@ A Node / TypeScript app or library. ESLint + Vitest, tests grow per feature.
 npm install
 npm run lint
 npm test
+npm run factory     # local dashboard → http://localhost:4700
 ```

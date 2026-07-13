@@ -106,3 +106,4 @@ if [ -f package.json ] && command -v npm >/dev/null 2>&1; then npm install --sil
 echo ""
 echo "Next → open Claude Code and run:  /setup"
 echo "       (writes PROJECT.md, applies the stack preset, seeds the roadmap, wires GitHub)"
+echo "Tip  → npm run factory  starts the local dashboard (http://localhost:4700)"

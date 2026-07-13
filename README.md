@@ -31,6 +31,14 @@ so you don't check anything by hand. (Claude Code and the package manager are th
    ```
    /factory-run 001
    ```
+4. **Watch it live — open the factory dashboard:**
+   ```
+   npm run factory        # → http://localhost:4700
+   ```
+   A local web app (zero dependencies — works on a fresh clone): the pipeline stepper shows the
+   running feature stage-by-stage, the kanban board drags features between *Queued / In progress /
+   Delivered* (writing straight back to `.factory/roadmap.md`), plus a file explorer, dev-cost
+   metering, and live updates whenever the factory writes a file. See `tools/dashboard/README.md`.
 
 Already know the config? Pre-fill `project-config.yaml` and run `./setup.sh --yes` to skip the questions.
 Full detail in **[SETUP.md](SETUP.md)**.
@@ -82,7 +90,8 @@ in `.claude/skills/` — the single source of truth for that recipe.
 │   ├── bugs.md · dev-cost.md · features/ · runs/
 ├── .claude/
 │   ├── skills/<name>/SKILL.md   the 10 recipes
-│   └── commands/                /setup and /factory-run
+│   └── commands/                /setup · /factory-run · /dashboard
+├── tools/dashboard/           ← local factory dashboard (npm run factory → localhost:4700)
 ├── .github/workflows/ci.yml + tests/ + tools/  (from the active stack preset)
 ```
 

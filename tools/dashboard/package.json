@@ -1,0 +1,6 @@
+{
+  "name": "factory-dashboard",
+  "private": true,
+  "type": "module",
+  "description": "Local factory dashboard — zero dependencies, served by Node built-ins. This file only marks the folder as ESM; there is nothing to install."
+}

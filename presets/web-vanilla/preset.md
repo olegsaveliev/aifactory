@@ -19,4 +19,5 @@ One `src/index.html`, plain HTML/CSS/JS, **no build step, no runtime dependency*
 npm install
 npm run lint        # node tools/lint.mjs
 npm test            # playwright test  (npx playwright install chromium once)
+npm run factory     # local dashboard → http://localhost:4700
 ```
